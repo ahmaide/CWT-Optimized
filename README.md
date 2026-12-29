@@ -4,6 +4,14 @@ An advanced, GPU-accelerated signal processing and computer vision pipeline desi
 
 By streaming raw acoustic datasets, mapping them into time-frequency spectrograms via 2D Continuous Wavelet Transform (CWT), and routing them through a YOLO object detection model, this system transforms raw subsurface vibrations into visual, localized earthquake classifications.
 
+## Demo
+
+[![CWT + YOLO earthquake detection demo](assets/cwt-demo.gif)](https://www.youtube.com/watch?v=UlbMn2-57ZA)
+
+**[Watch the full run on YouTube (3 min)](https://www.youtube.com/watch?v=UlbMn2-57ZA)**
+
+The dashboard (`GUI.py`, built with NiceGUI) steps through the pipeline's precomputed outputs: each file's wavelet maps at scales 2, 4, 8, 16, and 32, followed by the YOLO result for each scale. The middle of the video is sped up. At the end, an earthquake is detected at scales 2, 4, 8, and 16.
+
 ---
 
 ## Pipeline Architecture
